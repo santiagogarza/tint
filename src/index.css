@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+	--radius-card: 8px; /* DEMO DRIFT: Figma spec is 16px — Handshake section catches this */
+	--radius-button: 10px;
+	--radius-input: 8px;
+	--space-xs: 4px;
+	--space-sm: 8px;
+	--space-md: 16px;
+	--space-lg: 24px;
+	--space-xl: 32px;
+	--font-display: "DM Sans", system-ui, sans-serif;
+	--font-body: "Inter", system-ui, sans-serif;
+	--accent-50: oklch(0.97 0.02 250);
+	--accent-100: oklch(0.93 0.04 250);
+	--accent-200: oklch(0.86 0.08 250);
+	--accent-300: oklch(0.76 0.12 250);
+	--accent-400: oklch(0.66 0.16 250);
+	--accent-500: oklch(0.58 0.18 250);
+	--accent-600: oklch(0.5 0.17 250);
+	--accent-700: oklch(0.42 0.14 250);
+	--accent-800: oklch(0.34 0.1 250);
+	--accent-900: oklch(0.26 0.06 250);
+	--gray-50: oklch(0.98 0.005 250);
+	--gray-100: oklch(0.95 0.008 250);
+	--gray-200: oklch(0.9 0.01 250);
+	--gray-300: oklch(0.82 0.012 250);
+	--gray-400: oklch(0.7 0.015 250);
+	--gray-500: oklch(0.58 0.015 250);
+	--gray-600: oklch(0.48 0.012 250);
+	--gray-700: oklch(0.38 0.01 250);
+	--gray-800: oklch(0.28 0.008 250);
+	--gray-900: oklch(0.2 0.005 250);
+	--surface: oklch(0.99 0.003 250);
+	--surface-elevated: oklch(1 0 0);
+	--text-primary: oklch(0.2 0.01 250);
+	--text-secondary: oklch(0.48 0.012 250);
+	--border: oklch(0.9 0.01 250);
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+	min-height: 100%;
+}
+
+body {
+	margin: 0;
+	font-family: var(--font-body);
+	background: var(--surface);
+	color: var(--text-primary);
+	-webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+	font-family: var(--font-display);
+}

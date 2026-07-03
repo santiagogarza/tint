@@ -1,0 +1,51 @@
+---
+description: Tint brand guidelines for UI copy, color usage, typography, and component styling. Use when generating designs, slides, or UI in the Tint demo project.
+alwaysApply: false
+---
+
+# Tint brand guidelines
+
+## Voice
+
+- Calm, confident, minimal
+- No emojis in user-visible UI text
+- Sentence case for headings and buttons
+
+## Color
+
+- Primary accent: `--accent-500` (actions, active nav, key badges)
+- Hover accent: `--accent-600`
+- Surfaces: `--gray-50` page, white or `--gray-100` elevated cards
+- Text: `--gray-900` primary, `--gray-600` secondary
+- Borders: `--gray-200`
+
+## Typography
+
+- Display font (`--font-display`): page titles, theme names, card headings
+- Body font (`--font-body`): everything else
+- Page title: 30px / semibold / tight tracking
+- Section body: 14px secondary color
+
+## Radius (Figma spec)
+
+- Cards: **16px** (`--radius-card`)
+- Buttons: 10px
+- Inputs: 8px
+- Badges: pill (999px)
+
+## Spacing
+
+- Page padding: 24px horizontal, 32px vertical
+- Card padding: 24px
+- Section gap: 32px
+
+## Components
+
+- Cards: white background, subtle border, light shadow
+- Primary button: accent fill, white text
+- Secondary button: white fill, border, primary text
+- Badges: accent tint for active states, gray for neutral
+
+## Product name
+
+Always **Tint** (capital T). Tagline: "Theme studio".
