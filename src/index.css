@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-	--radius-card: 8px; /* DEMO DRIFT: Figma spec is 16px — Handshake section catches this */
+	--radius-card: 16px;
 	--radius-button: 10px;
 	--radius-input: 8px;
 	--space-xs: 4px;

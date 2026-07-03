@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 const NAV = [
 	{ to: "/", label: "Generate" },
 	{ to: "/gallery", label: "Gallery" },
+	{ to: "/remix", label: "Remix" },
 	{ to: "/export", label: "Export" },
 ];
 
